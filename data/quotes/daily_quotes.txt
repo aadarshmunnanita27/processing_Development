@@ -2382,3 +2382,4 @@
 [2026-12-17 02:12:45] Code never lies, comments sometimes do. - Ron Jeffries
 [2026-12-17 05:52:33] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
 [2026-12-17 15:21:22] It's not a bug – it's an undocumented feature. - Anonymous
+[2026-12-17 17:55:55] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
