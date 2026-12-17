@@ -2381,3 +2381,4 @@
 [2026-12-16 21:05:08] Code never lies, comments sometimes do. - Ron Jeffries
 [2026-12-17 02:12:45] Code never lies, comments sometimes do. - Ron Jeffries
 [2026-12-17 05:52:33] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
+[2026-12-17 15:21:22] It's not a bug – it's an undocumented feature. - Anonymous
