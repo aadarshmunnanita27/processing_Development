@@ -2388,3 +2388,4 @@
 [2026-12-18 09:57:24] Programming isn't about what you know; it's about what you can figure out. - Chris Pine
 [2026-12-18 12:34:13] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
 [2026-12-18 17:43:22] Programming isn't about what you know; it's about what you can figure out. - Chris Pine
+[2026-12-18 19:14:55] Make it work, make it right, make it fast. - Kent Beck
