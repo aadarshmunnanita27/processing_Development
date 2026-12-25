@@ -2425,3 +2425,4 @@
 [2026-12-25 00:50:43] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
 [2026-12-25 02:23:35] Good code is its own best documentation. - Steve McConnell
 [2026-12-25 06:00:01] Good code is its own best documentation. - Steve McConnell
+[2026-12-25 13:36:47] The best error message is the one that never shows up. - Thomas Fuchs
