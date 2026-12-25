@@ -2422,3 +2422,4 @@
 [2026-12-24 02:50:32] Programming isn't about what you know; it's about what you can figure out. - Chris Pine
 [2026-12-24 10:49:34] Code is like humor. When you have to explain it, it's bad. - Cory House
 [2026-12-24 18:45:13] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
+[2026-12-25 00:50:43] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
