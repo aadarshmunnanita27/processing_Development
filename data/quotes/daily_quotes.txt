@@ -2445,3 +2445,4 @@
 [2026-12-28 23:56:36] Make it work, make it right, make it fast. - Kent Beck
 [2026-12-29 03:15:27] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
 [2026-12-29 04:11:00] The only constant in the technology industry is change. - Marc Benioff
+[2026-12-29 04:18:50] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
